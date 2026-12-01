@@ -1,10 +1,20 @@
 {
   "product": "atlasqi-pdf",
-  "version": "1.4.39",
+  "version": "1.4.41",
   "channel": "beta",
-  "download_url": "https://github.com/pedro-orbital/atlasqi-pdf-releases/releases/download/v1.4.39/AtlasQI_PDF_Update_v1.4.39.zip",
-  "sha256": "caf782c40dc53440b36b6578f9474cc76bd770cddfb32bd2dcdf66fc4741c7da",
-  "release_notes": "AtlasQI PDF v1.4.39",
-  "published_at": "2026-10-13T12:43:19.9716890Z",
+  "download_url": "https://github.com/pedro-orbital/atlasqi-pdf-releases/releases/download/v1.4.41/AtlasQI_PDF_Update_v1.4.41.zip",
+  "sha256": "e956fc5337558e88f771c40819f3df310cf830d7f5290fb0bfa2cd334066dcf5",
+  "release_notes": [
+    "preservação da integridade das assinaturas PAdES sucessivas, com teste real de duas assinaturas de certificados sintéticos;",
+    "imagens independentes para os certificados de pessoa física e jurídica; ausência de imagem própria usa o ícone oficial do AtlasQI PDF, nunca a logo de outro signatário;",
+    "ajustes no editor visual da assinatura e na prévia do carimbo, preservando as dimensões 170 x 50 pt;",
+    "ferramentas acessíveis mesmo com PDF aberto e navegação funcional no Viewer, comprovada com teste Tk no Windows;",
+    "Enquadrar PDF para documentos fotografados, gerando uma nova cópia, sem sobrescrever o original;",
+    "correção da leitura de flags de assinatura do PyMuPDF: valor -1 não significa PDF assinado;",
+    "Separar PDF com nomes e caminhos longos no Windows/OneDrive;",
+    "suite de regressão Windows, assinatura, scanner, preview e auditoria do pacote concluída antes da publicação Beta;",
+    "distribuição somente no canal Beta até homologação do instalador com certificados ICP-Brasil reais e validação no ITI."
+  ],
+  "published_at": "2026-12-01T17:32:07.4825516Z",
   "minimum_supported_version": "0.9.3"
 }
