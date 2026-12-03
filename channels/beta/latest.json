@@ -1,20 +1,19 @@
 {
   "product": "atlasqi-pdf",
-  "version": "1.4.41",
+  "version": "1.4.42",
   "channel": "beta",
-  "download_url": "https://github.com/pedro-orbital/atlasqi-pdf-releases/releases/download/v1.4.41/AtlasQI_PDF_Update_v1.4.41.zip",
-  "sha256": "e956fc5337558e88f771c40819f3df310cf830d7f5290fb0bfa2cd334066dcf5",
+  "download_url": "https://github.com/pedro-orbital/atlasqi-pdf-releases/releases/download/v1.4.42/AtlasQI_PDF_Update_v1.4.42.zip",
+  "sha256": "1304d1f12b8514b135d17738e58db2936f90d4fd9996dc2400218d5f14276261",
   "release_notes": [
-    "preservação da integridade das assinaturas PAdES sucessivas, com teste real de duas assinaturas de certificados sintéticos;",
-    "imagens independentes para os certificados de pessoa física e jurídica; ausência de imagem própria usa o ícone oficial do AtlasQI PDF, nunca a logo de outro signatário;",
-    "ajustes no editor visual da assinatura e na prévia do carimbo, preservando as dimensões 170 x 50 pt;",
-    "ferramentas acessíveis mesmo com PDF aberto e navegação funcional no Viewer, comprovada com teste Tk no Windows;",
-    "Enquadrar PDF para documentos fotografados, gerando uma nova cópia, sem sobrescrever o original;",
-    "correção da leitura de flags de assinatura do PyMuPDF: valor -1 não significa PDF assinado;",
-    "Separar PDF com nomes e caminhos longos no Windows/OneDrive;",
-    "suite de regressão Windows, assinatura, scanner, preview e auditoria do pacote concluída antes da publicação Beta;",
-    "distribuição somente no canal Beta até homologação do instalador com certificados ICP-Brasil reais e validação no ITI."
+    "Corrigida a função Separar PDF no Windows/OneDrive: arquivos são serializados em memória e gravados por caminho estendido, sem dependência de gravação direta MuPDF em caminhos longos; nomes de saída encurtados.",
+    "A ferramenta Separar PDF e os cards da Home passam a priorizar o PDF já aberto, sem exigir seleção repetida.",
+    "Ao combinar PDFs, o documento atualmente aberto é incluído uma única vez, com alterações não salvas materializadas em cópia temporária; o original fica preservado.",
+    "A ferramenta Comprimir trabalha diretamente com o PDF aberto, inclusive alterações em memória, sem sobrescrever o original e preservando os bloqueios de segurança de assinaturas.",
+    "Editar, Organizar, Assinar e Imprimir na Home usam o documento aberto quando houver um.",
+    "Ao selecionar um e-CPF/e-CNPJ A1, o campo visual padrão de 170 × 50 pt é sugerido na última página, sem assinar automaticamente. O usuário ainda pode mover o campo e deve confirmar a assinatura.",
+    "Os perfis de imagem de cada certificado permanecem separados e as assinaturas sucessivas continuam com gravação incremental PAdES.",
+    "Testes Windows acrescentados para documento ativo, alteração não salva, caminhos OneDrive superiores a 260 caracteres, campo A1 e integridade criptográfica. A validação final com certificados reais no ITI permanece pendente."
   ],
-  "published_at": "2026-12-01T17:32:07.4825516Z",
+  "published_at": "2026-12-03T16:55:08.7350861Z",
   "minimum_supported_version": "0.9.3"
 }
